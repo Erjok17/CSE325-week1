@@ -1,0 +1,73 @@
+﻿W01 Assignment Submission
+
+Part 1: Web API Additional Record Output
+========================================
+[
+  {
+    "id": 1,
+    "name": "Classic Italian",
+    "isGlutenFree": false
+  },
+  {
+    "id": 2,
+    "name": "Veggie",
+    "isGlutenFree": true
+  },
+  {
+    "id": 3,
+    "name": "Pepperoni",
+    "isGlutenFree": false
+  },
+  {
+    "id": 4,
+    "name": "Hawaiian",
+    "isGlutenFree": false
+  }
+]
+
+Part 2: Sales Summary Function
+==============================
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Text;
+using System.Linq;
+
+public static void GenerateSalesSummaryReport(string directoryPath, string outputFilePath)
+{
+    try
+    {
+        var salesFiles = Directory.GetFiles(directoryPath, "sales*.txt");
+        decimal totalSales = 0;
+        var salesDetails = new List<(string FileName, decimal Amount)>();
+        var sb = new StringBuilder();
+        
+        foreach (var file in salesFiles)
+        {
+            var content = File.ReadAllText(file);
+            if (decimal.TryParse(content.Trim(), out decimal salesAmount))
+            {
+                totalSales += salesAmount;
+                salesDetails.Add((Path.GetFileName(file), salesAmount));
+            }
+        }
+        
+        sb.AppendLine("Sales Summary");
+        sb.AppendLine("----------------------------");
+        sb.AppendLine($" Total Sales: {totalSales.ToString("C")}");
+        sb.AppendLine();
+        sb.AppendLine(" Details:");
+        
+        foreach (var detail in salesDetails.OrderBy(d => d.FileName))
+        {
+            sb.AppendLine($"  {detail.FileName}: {detail.Amount.ToString("C")}");
+        }
+        
+        File.WriteAllText(outputFilePath, sb.ToString());
+        Console.WriteLine($"Sales summary report generated: {outputFilePath}");
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"Error generating sales report: {ex.Message}");
+    }
+}

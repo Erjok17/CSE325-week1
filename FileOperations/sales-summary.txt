@@ -1,0 +1,9 @@
+Sales Summary
+----------------------------
+ Total Sales: $1,234,567.89
+
+ Details:
+  sales-apr.txt: $530,864.32
+  sales-feb.txt: $234,567.89
+  sales-jan.txt: $123,456.78
+  sales-mar.txt: $345,678.90

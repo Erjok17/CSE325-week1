@@ -1,0 +1,17 @@
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\FileOperations.exe
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\FileOperations.deps.json
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\FileOperations.runtimeconfig.json
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\FileOperations.dll
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\FileOperations.pdb
+C:\Users\TechCharities\W01-Assignment\FileOperations\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.csproj.AssemblyReference.cache
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.AssemblyInfoInputs.cache
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.AssemblyInfo.cs
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.csproj.CoreCompileInputs.cache
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOper.DD5C2DC9.Up2Date
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.dll
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\refint\FileOperations.dll
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.pdb
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\FileOperations.genruntimeconfig.cache
+C:\Users\TechCharities\W01-Assignment\FileOperations\obj\Debug\net9.0\ref\FileOperations.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "mu5QBhz9ikw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TechCharities\\W01-Assignment\\FileOperations\\FileOperations.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TechCharities\\.nuget\\packages\\system.text.json\\9.0.8\\system.text.json.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
